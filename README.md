@@ -1,1 +1,1 @@
-# tugas-pertemuan-12_Artikel kampus
+Backend API Artikel Kampus menggunakan Vercel dan Supabase.
